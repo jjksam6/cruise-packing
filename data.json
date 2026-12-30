@@ -32,7 +32,7 @@
       "id": "family-003",
       "person": "Family",
       "item": "Ceiling fan",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": "Cabin air circulation"
@@ -41,7 +41,7 @@
       "id": "family-004",
       "person": "Family",
       "item": "Fan magnets",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Set",
       "notes": "Holds the fan to the metal ceiling"
@@ -50,7 +50,7 @@
       "id": "family-005",
       "person": "Family",
       "item": "Magnetic hooks",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Set",
       "notes": "From both lists — cabin hanging"
@@ -59,7 +59,7 @@
       "id": "family-006",
       "person": "Family",
       "item": "Cruise magnets",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Set",
       "notes": "Door / cabin metal surfaces"
@@ -77,7 +77,7 @@
       "id": "family-008",
       "person": "Family",
       "item": "Curtain clips",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Set",
       "notes": ""
@@ -86,7 +86,7 @@
       "id": "family-009",
       "person": "Family",
       "item": "Towel clips",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Set",
       "notes": "Pool / balcony towels"
@@ -95,7 +95,7 @@
       "id": "family-010",
       "person": "Family",
       "item": "Door decorations",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1 set",
       "notes": "Optional cabin door decor"
@@ -104,7 +104,7 @@
       "id": "family-011",
       "person": "Family",
       "item": "Folding fan",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": "Listed under maybe-needed but previously packed"
@@ -113,7 +113,7 @@
       "id": "family-012",
       "person": "Family",
       "item": "Waterproof bag",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": "From Michael phone list — documents / electronics"
@@ -122,7 +122,7 @@
       "id": "family-013",
       "person": "Family",
       "item": "Backpack",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": "From Michael phone list"
@@ -131,7 +131,7 @@
       "id": "family-014",
       "person": "Family",
       "item": "Collapsible backpacks / duffle?",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1–2",
       "notes": "Optional extra carry"
@@ -140,7 +140,7 @@
       "id": "family-015",
       "person": "Family",
       "item": "Small shoulder bag",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": "Shared day bag if not using personal ones"
@@ -149,7 +149,7 @@
       "id": "family-016",
       "person": "Family",
       "item": "Ducks",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Pack",
       "notes": "Cruise duck-hiding tradition"
@@ -167,7 +167,7 @@
       "id": "family-018",
       "person": "Family",
       "item": "Poo-Pourri",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": ""
@@ -185,7 +185,7 @@
       "id": "family-020",
       "person": "Family",
       "item": "Safety pins",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Pack",
       "notes": ""
@@ -194,7 +194,7 @@
       "id": "family-021",
       "person": "Family",
       "item": "Ziplock bags",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "Pack",
       "notes": "Assorted sizes"
@@ -203,7 +203,7 @@
       "id": "family-022",
       "person": "Family",
       "item": "Laundry bag",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "1",
       "notes": ""
@@ -212,7 +212,7 @@
       "id": "family-023",
       "person": "Family",
       "item": "Listerine strips / spray",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "1",
       "notes": ""
@@ -230,7 +230,7 @@
       "id": "family-025",
       "person": "Family",
       "item": "Soap",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "1",
       "notes": ""
@@ -248,7 +248,7 @@
       "id": "family-027",
       "person": "Family",
       "item": "Wipes and doggie bags",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "Pack",
       "notes": ""
@@ -257,7 +257,7 @@
       "id": "family-028",
       "person": "Family",
       "item": "Melatonin",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -266,7 +266,7 @@
       "id": "family-029",
       "person": "Family",
       "item": "Tylenol",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -275,7 +275,7 @@
       "id": "family-030",
       "person": "Family",
       "item": "Anti-phlegm / mucus",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -284,7 +284,7 @@
       "id": "family-031",
       "person": "Family",
       "item": "Tums",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -293,7 +293,7 @@
       "id": "family-032",
       "person": "Family",
       "item": "Migraine relief",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -302,7 +302,7 @@
       "id": "family-033",
       "person": "Family",
       "item": "Cold / flu — NyQuil & DayQuil",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1 each",
       "notes": ""
@@ -311,7 +311,7 @@
       "id": "family-034",
       "person": "Family",
       "item": "Diarrhea relief",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -320,7 +320,7 @@
       "id": "family-035",
       "person": "Family",
       "item": "Motion sickness patches",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "Pack",
       "notes": ""
@@ -329,7 +329,7 @@
       "id": "family-036",
       "person": "Family",
       "item": "Famotidine",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": "Acid reducer"
@@ -338,7 +338,7 @@
       "id": "family-037",
       "person": "Family",
       "item": "Allergy medicine",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -347,7 +347,7 @@
       "id": "family-038",
       "person": "Family",
       "item": "Gas relief",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -356,7 +356,7 @@
       "id": "family-039",
       "person": "Family",
       "item": "Caffeine",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -365,7 +365,7 @@
       "id": "family-040",
       "person": "Family",
       "item": "Petroleum jelly",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1",
       "notes": ""
@@ -374,7 +374,7 @@
       "id": "family-041",
       "person": "Family",
       "item": "Sunscreen",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "1+",
       "notes": "Reef-safe if snorkeling"
@@ -383,7 +383,7 @@
       "id": "family-042",
       "person": "Family",
       "item": "Flossers",
-      "packed": true,
+      "packed": false,
       "category": "Medicine",
       "qty": "Pack",
       "notes": ""
@@ -392,7 +392,7 @@
       "id": "family-043",
       "person": "Family",
       "item": "Sunglasses",
-      "packed": true,
+      "packed": false,
       "category": "Other",
       "qty": "",
       "notes": ""
@@ -410,7 +410,7 @@
       "id": "michael-001",
       "person": "Michael",
       "item": "Toothbrush — Michael",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "1",
       "notes": ""
@@ -419,7 +419,7 @@
       "id": "michael-002",
       "person": "Michael",
       "item": "Toothpaste — Michael",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "1",
       "notes": ""
@@ -428,7 +428,7 @@
       "id": "michael-003",
       "person": "Michael",
       "item": "Hanging toiletry case",
-      "packed": true,
+      "packed": false,
       "category": "Toiletries",
       "qty": "1",
       "notes": ""
@@ -446,7 +446,7 @@
       "id": "michael-005",
       "person": "Michael",
       "item": "Waterproof phone case / pouch",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": "On both lists"
@@ -455,7 +455,7 @@
       "id": "michael-006",
       "person": "Michael",
       "item": "Water / swim shirts",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "2",
       "notes": "1 with hoodie, 1 without (phone list + typed list)"
@@ -464,7 +464,7 @@
       "id": "michael-007",
       "person": "Michael",
       "item": "Swim shorts",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "2",
       "notes": "Phone list + typed list"
@@ -473,7 +473,7 @@
       "id": "michael-008",
       "person": "Michael",
       "item": "Shorts",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Set",
       "notes": "Everyday"
@@ -482,7 +482,7 @@
       "id": "michael-009",
       "person": "Michael",
       "item": "Shirts",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Set",
       "notes": "Everyday"
@@ -491,7 +491,7 @@
       "id": "michael-010",
       "person": "Michael",
       "item": "Underwear",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Set",
       "notes": ""
@@ -500,7 +500,7 @@
       "id": "michael-011",
       "person": "Michael",
       "item": "Socks",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Set",
       "notes": ""
@@ -509,7 +509,7 @@
       "id": "michael-012",
       "person": "Michael",
       "item": "Crocs",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1 pair",
       "notes": ""
@@ -518,7 +518,7 @@
       "id": "michael-013",
       "person": "Michael",
       "item": "Hey Dudes",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1 pair",
       "notes": "Optional — “lol maybe”"
@@ -527,7 +527,7 @@
       "id": "michael-014",
       "person": "Michael",
       "item": "Hawaiian shirt",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -536,7 +536,7 @@
       "id": "michael-015",
       "person": "Michael",
       "item": "Nice shorts",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": "Dinner / formal-casual"
@@ -545,7 +545,7 @@
       "id": "michael-016",
       "person": "Michael",
       "item": "Nice shirt",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": "Dinner / formal-casual"
@@ -554,7 +554,7 @@
       "id": "michael-017",
       "person": "Michael",
       "item": "Sunglasses",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -563,7 +563,7 @@
       "id": "michael-018",
       "person": "Michael",
       "item": "Pills",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Pack",
       "notes": "Personal meds (separate from family kit)"
@@ -572,7 +572,7 @@
       "id": "michael-019",
       "person": "Michael",
       "item": "Prejym",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -581,7 +581,7 @@
       "id": "michael-020",
       "person": "Michael",
       "item": "Mio",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -590,7 +590,7 @@
       "id": "michael-021",
       "person": "Michael",
       "item": "Measuring spoon (1/2 Tbsp)",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -599,7 +599,7 @@
       "id": "michael-022",
       "person": "Michael",
       "item": "ACV",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": "Apple cider vinegar"
@@ -608,7 +608,7 @@
       "id": "michael-023",
       "person": "Michael",
       "item": "Shaker cup",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -617,7 +617,7 @@
       "id": "michael-024",
       "person": "Michael",
       "item": "Shoulder bag",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -626,7 +626,7 @@
       "id": "michael-025",
       "person": "Michael",
       "item": "Pillows",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1+",
       "notes": ""
@@ -635,7 +635,7 @@
       "id": "michael-026",
       "person": "Michael",
       "item": "Charging block",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -644,7 +644,7 @@
       "id": "michael-027",
       "person": "Michael",
       "item": "Charging cords",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Set",
       "notes": ""
@@ -653,7 +653,7 @@
       "id": "michael-028",
       "person": "Michael",
       "item": "Comb?",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": "Confirm if packing"
@@ -662,7 +662,7 @@
       "id": "michael-029",
       "person": "Michael",
       "item": "Shaver",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -671,7 +671,7 @@
       "id": "michael-030",
       "person": "Michael",
       "item": "Shammy",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -680,7 +680,7 @@
       "id": "michael-031",
       "person": "Michael",
       "item": "Jen’s fun toys",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "Pack",
       "notes": ""
@@ -689,7 +689,7 @@
       "id": "michael-032",
       "person": "Michael",
       "item": "Vibrams",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1 pair",
       "notes": ""
@@ -698,7 +698,7 @@
       "id": "michael-033",
       "person": "Michael",
       "item": "Kindle",
-      "packed": true,
+      "packed": false,
       "category": "Michael",
       "qty": "1",
       "notes": ""
@@ -707,7 +707,7 @@
       "id": "michael-034",
       "person": "Michael",
       "item": "Royal Carribean hat",
-      "packed": true,
+      "packed": false,
       "category": "Other",
       "qty": "",
       "notes": ""
@@ -716,7 +716,7 @@
       "id": "michael-035",
       "person": "Michael",
       "item": "Small shoulder bag",
-      "packed": true,
+      "packed": false,
       "category": "Other",
       "qty": "",
       "notes": ""
