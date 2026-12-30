@@ -14,7 +14,7 @@
       "id": "family-001",
       "person": "Family",
       "item": "Passports",
-      "packed": true,
+      "packed": false,
       "category": "Shared Cruise Gear",
       "qty": "All",
       "notes": "Keep together in waterproof bag"
