@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b4f6c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1620" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<title>Cruise Packing Checklist</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f2f5f8;
+    --card: #ffffff;
+    --text: #16202b;
+    --muted: #5b6b7b;
+    --line: #dde4ea;
+    --accent: #0b6e99;
+    --accent-contrast: #ffffff;
+    --green: #1a8a45;
+    --green-bg: #e3f6ea;
+    --danger: #c0322b;
+    --chip: #e9eef3;
+    --warn-bg: #fff4d6;
+    --warn-text: #6b4b00;
+    --shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b1219;
+      --card: #15202b;
+      --text: #e8eef4;
+      --muted: #9aabbc;
+      --line: #263544;
+      --accent: #4fb8e6;
+      --accent-contrast: #06202c;
+      --green: #4ade80;
+      --green-bg: #123524;
+      --danger: #ff7b72;
+      --chip: #1f2d3a;
+      --warn-bg: #3a2f10;
+      --warn-text: #ffd978;
+      --shadow: 0 1px 3px rgba(0,0,0,.4);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 12px 12px 120px; }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 4px 0 10px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
+  .icon-btn {
+    min-width: 44px; min-height: 44px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--card); color: var(--text); font-size: 20px; cursor: pointer;
+  }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+  .controls { padding: 12px; display: grid; gap: 10px; position: sticky; top: 0; z-index: 5; }
+  label.lbl { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+  select, input[type=text], input[type=password] {
+    width: 100%; min-height: 46px; font-size: 17px; padding: 8px 12px; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text);
+  }
+  .seg { display: flex; background: var(--chip); border-radius: 12px; padding: 3px; gap: 3px; }
+  .seg button {
+    flex: 1; min-height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--text);
+    font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+  .seg button[aria-pressed=true] { background: var(--card); color: var(--accent); box-shadow: var(--shadow); }
+  .progress-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: 600; }
+  .progress-head .count { color: var(--muted); font-weight: 500; }
+  .bar { height: 10px; border-radius: 999px; background: var(--chip); overflow: hidden; margin-top: 6px; }
+  .bar > div { height: 100%; width: 0; background: var(--green); transition: width .25s ease; }
+  .people { display: flex; gap: 6px; overflow-x: auto; padding: 10px 2px 2px; -webkit-overflow-scrolling: touch; }
+  .pill {
+    flex: 0 0 auto; border: 1px solid var(--line); background: var(--card); color: var(--text);
+    border-radius: 999px; padding: 6px 12px; font-size: 14px; min-height: 36px; cursor: pointer; white-space: nowrap;
+  }
+  .pill.active { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+  .pill .n { color: var(--muted); margin-left: 4px; }
+  .status { font-size: 13px; color: var(--muted); min-height: 18px; display: flex; justify-content: space-between; gap: 8px; }
+  .status .err { color: var(--danger); }
+  .status .ok { color: var(--green); }
+  .notice { margin: 10px 0; padding: 10px 12px; border-radius: 12px; background: var(--warn-bg); color: var(--warn-text); font-size: 14px; }
+  .notice button { margin-top: 6px; }
+  .group { margin-top: 16px; }
+  .group h2 {
+    font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+    margin: 0 4px 6px; display: flex; justify-content: space-between;
+  }
+  .group h2 .who { text-transform: none; letter-spacing: 0; font-weight: 500; }
+  ul.items { list-style: none; margin: 0; padding: 0; overflow: hidden; }
+  li.item { display: flex; align-items: stretch; border-top: 1px solid var(--line); }
+  li.item:first-child { border-top: 0; }
+  label.row { flex: 1; display: flex; align-items: center; gap: 12px; padding: 10px 6px 10px 12px; min-height: 56px; cursor: pointer; }
+  label.row input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .box {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px; border: 2px solid var(--muted);
+    display: grid; place-items: center; background: transparent; transition: background .15s, border-color .15s;
+  }
+  .box svg { width: 20px; height: 20px; stroke: #fff; opacity: 0; }
+  @media (prefers-color-scheme: dark) { .box svg { stroke: #06210f; } }
+  label.row input:checked + .box { background: var(--green); border-color: var(--green); }
+  label.row input:checked + .box svg { opacity: 1; }
+  label.row input:focus-visible + .box { outline: 3px solid var(--accent); outline-offset: 2px; }
+  label.row input:disabled ~ .txt { opacity: .85; }
+  .txt { flex: 1; min-width: 0; }
+  .name { font-size: 17px; overflow-wrap: anywhere; }
+  li.item.packed .name { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 2px; overflow-wrap: anywhere; }
+  .meta .qty { display: inline-block; background: var(--chip); border-radius: 6px; padding: 0 6px; margin-right: 6px; color: var(--text); }
+  .meta .person { font-weight: 600; margin-right: 6px; }
+  button.remove {
+    flex: 0 0 auto; width: 48px; border: 0; background: transparent; color: var(--muted); font-size: 22px; cursor: pointer;
+  }
+  button.remove:active { color: var(--danger); }
+  .empty { padding: 24px 12px; text-align: center; color: var(--muted); }
+  .fab {
+    position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom));
+    min-height: 54px; padding: 0 22px; border-radius: 999px; border: 0; background: var(--accent); color: var(--accent-contrast);
+    font-size: 17px; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.25); cursor: pointer; z-index: 10;
+  }
+  .fab[disabled] { opacity: .5; }
+  dialog {
+    border: 0; border-radius: 18px; padding: 0; width: min(94vw, 480px); background: var(--card); color: var(--text);
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
+  }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  .dlg { padding: 18px; display: grid; gap: 12px; }
+  .dlg h2 { margin: 0; font-size: 19px; }
+  .dlg .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; margin-top: 4px; }
+  .btn { min-height: 46px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--chip); color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; }
+  .btn.primary { background: var(--accent); color: var(--accent-contrast); border-color: transparent; }
+  .btn.danger { color: var(--danger); }
+  .small { font-size: 13px; color: var(--muted); }
+  .small a { color: var(--accent); }
+  ol.steps { padding-left: 20px; margin: 0; font-size: 14px; }
+  ol.steps li { margin-bottom: 4px; }
+  footer.bottom { margin-top: 28px; text-align: center; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>🧳 Cruise Packing</h1>
+    <button class="icon-btn" id="settingsBtn" aria-label="Settings" title="Settings">⚙️</button>
+  </header>
+
+  <div class="notice" id="viewOnly" hidden>
+    <strong>View only.</strong> To check, add or remove items on this device, tap Settings and paste the GitHub editing token.
+    <div><button class="btn" id="viewOnlySettings">Open settings</button></div>
+  </div>
+
+  <section class="card controls" aria-label="Filters">
+    <div>
+      <label class="lbl" for="personSel">Who</label>
+      <select id="personSel"></select>
+    </div>
+    <div class="seg" role="group" aria-label="Show">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="unpacked" aria-pressed="false">To pack</button>
+      <button data-filter="packed" aria-pressed="false">Packed</button>
+    </div>
+    <div>
+      <div class="progress-head"><span id="progressLabel">Packed</span><span class="count" id="progressCount"></span></div>
+      <div class="bar" aria-hidden="true"><div id="progressBar"></div></div>
+      <div class="people" id="peoplePills"></div>
+    </div>
+    <div class="status"><span id="statusText">Loading…</span><span id="statusTime"></span></div>
+  </section>
+
+  <main id="list" aria-live="polite"></main>
+
+  <footer class="bottom">
+    <button class="btn danger" id="resetBtn">Reset all to unpacked</button>
+  </footer>
+</div>
+
+<button class="fab" id="addBtn">＋ Add item</button>
+
+<dialog id="addDlg">
+  <form class="dlg" id="addForm" method="dialog">
+    <h2>Add item</h2>
+    <div>
+      <label class="lbl" for="addName">Item</label>
+      <input type="text" id="addName" required maxlength="120" autocomplete="off" placeholder="e.g. Sunscreen stick">
+    </div>
+    <div class="two">
+      <div>
+        <label class="lbl" for="addPerson">Who</label>
+        <select id="addPerson"></select>
+      </div>
+      <div>
+        <label class="lbl" for="addQty">Qty</label>
+        <input type="text" id="addQty" maxlength="30" autocomplete="off" placeholder="1">
+      </div>
+    </div>
+    <div>
+      <label class="lbl" for="addCat">Category</label>
+      <input type="text" id="addCat" list="catList" maxlength="60" autocomplete="off" placeholder="Pick or type a new one">
+      <datalist id="catList"></datalist>
+    </div>
+    <div>
+      <label class="lbl" for="addNotes">Notes</label>
+      <input type="text" id="addNotes" maxlength="200" autocomplete="off">
+    </div>
+    <div class="actions">
+      <button class="btn" value="cancel" formnovalidate>Cancel</button>
+      <button class="btn primary" id="addSave" value="save">Add</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="settingsDlg">
+  <div class="dlg">
+    <h2>Settings</h2>
+    <p class="small" id="tokenState"></p>
+    <div>
+      <label class="lbl" for="tokenInput">GitHub editing token</label>
+      <input type="password" id="tokenInput" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
+    </div>
+    <p class="small">The token is saved only in this browser on this device. It is never put in the shared list.</p>
+    <details>
+      <summary class="small">How to make a token</summary>
+      <ol class="steps">
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> while signed in to GitHub.</li>
+        <li>Name it “Packing checklist”, set Expiration (for example 1 year).</li>
+        <li>Under Repository access pick “Only select repositories” and choose <strong>cruise-packing</strong>.</li>
+        <li>Under Permissions → Repository permissions set <strong>Contents</strong> to <strong>Read and write</strong>.</li>
+        <li>Tap Generate token, copy it, and paste it above.</li>
+      </ol>
+    </details>
+    <div class="actions">
+      <button class="btn danger" id="tokenClear">Remove token</button>
+      <button class="btn" id="settingsClose">Close</button>
+      <button class="btn primary" id="tokenSave">Save &amp; test</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  'use strict';
+
+  var OWNER = 'jjksam6';
+  var REPO = 'cruise-packing';
+  var BRANCH = 'main';
+  var DATA_PATH = 'data.json';
+  var API = 'https://api.github.com/repos/' + OWNER + '/' + REPO + '/contents/' + DATA_PATH;
+  var TOKEN_KEY = 'cruise-packing-token';
+  var PERSON_KEY = 'cruise-packing-person';
+  var FILTER_KEY = 'cruise-packing-filter';
+  var DEBOUNCE_MS = 1500;
+  var REFRESH_MS = 30000;
+  var MAX_RETRIES = 6;
+
+  var state = {
+    data: null,          // latest known remote data with pending ops applied
+    sha: null,
+    etag: null,
+    pending: [],         // ops not yet committed
+    saving: false,
+    saveTimer: null,
+    token: '',
+    person: 'All',
+    filter: 'all',
+    lastSync: null,
+    lastError: ''
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+  function canEdit() { return !!state.token; }
+
+  // ---------- data helpers ----------
+  function normalize(d) {
+    if (!d || !Array.isArray(d.items)) throw new Error('data.json has an unexpected format');
+    if (!Array.isArray(d.people)) d.people = [];
+    d.items.forEach(function (it) {
+      it.packed = !!it.packed;
+      it.category = it.category || 'Other';
+      it.qty = it.qty == null ? '' : String(it.qty);
+      it.notes = it.notes == null ? '' : String(it.notes);
+    });
+    return d;
+  }
+
+  function applyOp(d, op) {
+    var i, it;
+    if (op.type === 'toggle') {
+      it = d.items.find(function (x) { return x.id === op.id; });
+      if (it) it.packed = !!op.packed;
+    } else if (op.type === 'add') {
+      if (!d.items.some(function (x) { return x.id === op.item.id; })) {
+        d.items.push(clone(op.item));
+        if (d.people.indexOf(op.item.person) === -1) d.people.push(op.item.person);
+      }
+    } else if (op.type === 'remove') {
+      d.items = d.items.filter(function (x) { return x.id !== op.id; });
+    } else if (op.type === 'reset') {
+      for (i = 0; i < d.items.length; i++) d.items[i].packed = false;
+    }
+    return d;
+  }
+
+  function applyOps(d, ops) {
+    ops.forEach(function (op) { applyOp(d, op); });
+    return d;
+  }
+
+  function b64encodeUtf8(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = '';
+    for (var i = 0; i < bytes.length; i += 0x8000) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    }
+    return btoa(bin);
+  }
+
+  function b64decodeUtf8(b64) {
+    var bin = atob(String(b64).replace(/\s/g, ''));
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+
+  function headers(extra) {
+    var h = { 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+    if (state.token) h['Authorization'] = 'Bearer ' + state.token;
+    if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
+    return h;
+  }
+
+  // Reads the latest data.json through the contents API. Uses ETag so unchanged
+  // checks (304) don't count against GitHub's rate limit.
+  function fetchRemote(useEtag) {
+    var h = headers();
+    if (useEtag && state.etag) h['If-None-Match'] = state.etag;
+    return fetch(API + '?ref=' + BRANCH + '&t=' + Date.now(), { headers: h, cache: 'no-store' }).then(function (res) {
+      if (res.status === 304) return null;
+      if (res.status === 401) throw new Error('GitHub rejected the saved token. Open Settings and paste a valid token.');
+      if (res.status === 403 || res.status === 429) throw new Error('GitHub rate limit reached. Will retry shortly.');
+      if (!res.ok) throw new Error('Could not load the list (HTTP ' + res.status + ').');
+      state.etag = res.headers.get('ETag') || null;
+      return res.json().then(function (j) {
+        return { sha: j.sha, data: normalize(JSON.parse(b64decodeUtf8(j.content))) };
+      });
+    });
+  }
+
+  function putRemote(data, sha, message) {
+    var body = {
+      message: message,
+      content: b64encodeUtf8(JSON.stringify(data, null, 2) + '\n'),
+      sha: sha,
+      branch: BRANCH
+    };
+    return fetch(API, {
+      method: 'PUT',
+      headers: headers({ 'Content-Type': 'application/json' }),
+      body: JSON.stringify(body),
+      cache: 'no-store'
+    });
+  }
+
+  // ---------- saving ----------
+  function queueOp(op) {
+    if (!canEdit()) return;
+    state.pending.push(op);
+    applyOp(state.data, op);
+    render();
+    setStatus('Unsaved changes…');
+    clearTimeout(state.saveTimer);
+    state.saveTimer = setTimeout(flush, DEBOUNCE_MS);
+  }
+
+  function describeOps(ops) {
+    if (ops.length === 1) {
+      var op = ops[0];
+      if (op.type === 'toggle') return (op.packed ? 'Pack ' : 'Unpack ') + op.label;
+      if (op.type === 'add') return 'Add ' + op.item.item;
+      if (op.type === 'remove') return 'Remove ' + op.label;
+      if (op.type === 'reset') return 'Reset all to unpacked';
+    }
+    return 'Update packing checklist (' + ops.length + ' changes)';
+  }
+
+  function flush() {
+    clearTimeout(state.saveTimer);
+    if (state.saving || !state.pending.length || !canEdit()) return Promise.resolve();
+    state.saving = true;
+    var ops = state.pending.slice();
+    setStatus('Saving…');
+    return saveOps(ops, 0).then(function (result) {
+      state.pending = state.pending.slice(ops.length);
+      state.sha = result.sha;
+      state.etag = null;
+      state.data = applyOps(clone(result.data), state.pending);
+      state.lastSync = new Date();
+      state.lastError = '';
+      state.saving = false;
+      render();
+      if (state.pending.length) return flush();
+      setStatus('Saved', 'ok');
+    }).catch(function (err) {
+      state.saving = false;
+      state.lastError = err && err.message ? err.message : String(err);
+      setStatus('Not saved: ' + state.lastError + ' Tap to retry.', 'err');
+      render();
+    });
+  }
+
+  // Fetch latest, reapply our ops on top, PUT with the current sha; on conflict retry.
+  function saveOps(ops, attempt) {
+    return fetchRemote(false).then(function (remote) {
+      var merged = applyOps(clone(remote.data), ops);
+      return putRemote(merged, remote.sha, describeOps(ops)).then(function (res) {
+        if (res.ok) {
+          return res.json().then(function (j) {
+            return { sha: j.content && j.content.sha, data: merged };
+          });
+        }
+        if ((res.status === 409 || res.status === 422) && attempt < MAX_RETRIES) {
+          return new Promise(function (r) { setTimeout(r, 400 * (attempt + 1)); }).then(function () {
+            return saveOps(ops, attempt + 1);
+          });
+        }
+        if (res.status === 401) throw new Error('GitHub rejected the token (401).');
+        if (res.status === 403 || res.status === 404) throw new Error('Token cannot write to this repo (' + res.status + '). Check it has Contents: Read and write on cruise-packing.');
+        throw new Error('GitHub save failed (HTTP ' + res.status + ').');
+      });
+    });
+  }
+
+  // ---------- refreshing ----------
+  function refresh(force) {
+    if (state.saving) return Promise.resolve();
+    if (!force && document.visibilityState === 'hidden') return Promise.resolve();
+    return fetchRemote(!force).then(function (remote) {
+      if (state.saving) return;
+      if (remote) {
+        state.sha = remote.sha;
+        state.data = applyOps(clone(remote.data), state.pending);
+      }
+      state.lastSync = new Date();
+      if (!state.pending.length) state.lastError = '';
+      render();
+      if (!state.pending.length && !state.lastError) setStatus('Up to date', 'ok');
+    }).catch(function (err) {
+      if (!state.pending.length) setStatus(err.message || 'Could not refresh.', 'err');
+    });
+  }
+
+  // ---------- rendering ----------
+  function people() {
+    var list = (state.data && state.data.people) ? state.data.people.slice() : [];
+    if (state.data) state.data.items.forEach(function (it) { if (list.indexOf(it.person) === -1) list.push(it.person); });
+    return list;
+  }
+
+  function counts(person) {
+    var items = state.data ? state.data.items.filter(function (it) { return person === 'All' || it.person === person; }) : [];
+    return { packed: items.filter(function (it) { return it.packed; }).length, total: items.length };
+  }
+
+  function fillPersonSelects() {
+    var ps = people();
+    var sel = $('personSel');
+    var cur = state.person;
+    sel.innerHTML = '';
+    ['All'].concat(ps).forEach(function (p) {
+      var o = document.createElement('option');
+      o.value = p; o.textContent = p === 'All' ? 'All (everyone)' : p;
+      sel.appendChild(o);
+    });
+    if (['All'].concat(ps).indexOf(cur) === -1) cur = state.person = 'All';
+    sel.value = cur;
+
+    var add = $('addPerson');
+    var prev = add.value;
+    add.innerHTML = '';
+    ps.forEach(function (p) {
+      var o = document.createElement('option');
+      o.value = p; o.textContent = p;
+      add.appendChild(o);
+    });
+    if (prev && ps.indexOf(prev) !== -1) add.value = prev;
+
+    var dl = $('catList');
+    var cats = [];
+    if (state.data) state.data.items.forEach(function (it) { if (cats.indexOf(it.category) === -1) cats.push(it.category); });
+    dl.innerHTML = '';
+    cats.sort().forEach(function (c) {
+      var o = document.createElement('option');
+      o.value = c;
+      dl.appendChild(o);
+    });
+  }
+
+  function renderPills() {
+    var box = $('peoplePills');
+    box.innerHTML = '';
+    ['All'].concat(people()).forEach(function (p) {
+      var c = counts(p);
+      var b = document.createElement('button');
+      b.className = 'pill' + (state.person === p ? ' active' : '');
+      b.type = 'button';
+      b.innerHTML = '';
+      b.appendChild(document.createTextNode(p));
+      var n = document.createElement('span');
+      n.className = 'n';
+      n.textContent = c.packed + '/' + c.total;
+      b.appendChild(n);
+      b.setAttribute('aria-label', p + ': ' + c.packed + ' of ' + c.total + ' packed');
+      b.addEventListener('click', function () { setPerson(p); });
+      box.appendChild(b);
+    });
+  }
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function renderItem(it) {
+    var li = el('li', 'item' + (it.packed ? ' packed' : ''));
+    var label = el('label', 'row');
+    var cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.checked = it.packed;
+    cb.disabled = !canEdit();
+    cb.setAttribute('aria-label', it.item + (it.packed ? ' (packed)' : ' (not packed)'));
+    cb.addEventListener('change', function () {
+      queueOp({ type: 'toggle', id: it.id, packed: cb.checked, label: it.item + ' (' + it.person + ')' });
+    });
+    var box = el('span', 'box');
+    box.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    var txt = el('div', 'txt');
+    txt.appendChild(el('div', 'name', it.item));
+    var meta = el('div', 'meta');
+    if (state.person === 'All') meta.appendChild(el('span', 'person', it.person));
+    if (it.qty) meta.appendChild(el('span', 'qty', 'Qty ' + it.qty));
+    if (it.notes) meta.appendChild(document.createTextNode(it.notes));
+    if (meta.childNodes.length) txt.appendChild(meta);
+    label.appendChild(cb);
+    label.appendChild(box);
+    label.appendChild(txt);
+    li.appendChild(label);
+    if (canEdit()) {
+      var rm = el('button', 'remove', '✕');
+      rm.type = 'button';
+      rm.setAttribute('aria-label', 'Remove ' + it.item);
+      rm.addEventListener('click', function () {
+        if (confirm('Remove "' + it.item + '" from ' + it.person + "'s list?")) {
+          queueOp({ type: 'remove', id: it.id, label: it.item + ' (' + it.person + ')' });
+        }
+      });
+      li.appendChild(rm);
+    }
+    return li;
+  }
+
+  function render() {
+    if (!state.data) return;
+    fillPersonSelects();
+    renderPills();
+
+    var c = counts(state.person);
+    $('progressLabel').textContent = state.person === 'All' ? 'Everyone packed' : state.person + ' packed';
+    $('progressCount').textContent = c.packed + ' / ' + c.total + (c.total ? '  (' + Math.round(100 * c.packed / c.total) + '%)' : '');
+    $('progressBar').style.width = (c.total ? (100 * c.packed / c.total) : 0) + '%';
+
+    Array.prototype.forEach.call(document.querySelectorAll('.seg button'), function (b) {
+      b.setAttribute('aria-pressed', b.dataset.filter === state.filter ? 'true' : 'false');
+    });
+
+    $('viewOnly').hidden = canEdit();
+    $('addBtn').disabled = !canEdit();
+    $('resetBtn').hidden = !canEdit();
+
+    var list = $('list');
+    list.innerHTML = '';
+    var items = state.data.items.filter(function (it) {
+      if (state.person !== 'All' && it.person !== state.person) return false;
+      if (state.filter === 'unpacked' && it.packed) return false;
+      if (state.filter === 'packed' && !it.packed) return false;
+      return true;
+    });
+
+    if (!items.length) {
+      list.appendChild(el('div', 'empty', state.filter === 'unpacked' ? 'Nothing left to pack here 🎉' : 'No items to show.'));
+      return;
+    }
+
+    // Group: by person (in people order) when viewing All, then by category in list order.
+    var groups = [];
+    var index = {};
+    var order = people();
+    var sorted = items.slice().sort(function (a, b) {
+      if (state.person !== 'All') return 0;
+      return order.indexOf(a.person) - order.indexOf(b.person);
+    });
+    sorted.forEach(function (it) {
+      var key = (state.person === 'All' ? it.person + '\u0000' : '') + it.category;
+      if (!(key in index)) { index[key] = groups.length; groups.push({ person: it.person, category: it.category, items: [] }); }
+      groups[index[key]].items.push(it);
+    });
+
+    groups.forEach(function (g) {
+      var sec = el('section', 'group');
+      var h = el('h2');
+      h.appendChild(el('span', null, g.category));
+      var gp = g.items.filter(function (x) { return x.packed; }).length;
+      var right = el('span', 'who', (state.person === 'All' ? g.person + ' · ' : '') + gp + '/' + g.items.length);
+      h.appendChild(right);
+      sec.appendChild(h);
+      var card = el('div', 'card');
+      var ul = el('ul', 'items');
+      g.items.forEach(function (it) { ul.appendChild(renderItem(it)); });
+      card.appendChild(ul);
+      sec.appendChild(card);
+      list.appendChild(sec);
+    });
+  }
+
+  function setStatus(text, kind) {
+    var s = $('statusText');
+    s.textContent = text;
+    s.className = kind || '';
+    $('statusTime').textContent = state.lastSync ? 'Updated ' + state.lastSync.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : '';
+  }
+
+  function setPerson(p) {
+    state.person = p;
+    lsSet(PERSON_KEY, p);
+    render();
+  }
+
+  // ---------- events ----------
+  $('personSel').addEventListener('change', function (e) { setPerson(e.target.value); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.seg button'), function (b) {
+    b.addEventListener('click', function () {
+      state.filter = b.dataset.filter;
+      lsSet(FILTER_KEY, state.filter);
+      render();
+    });
+  });
+
+  $('statusText').addEventListener('click', function () {
+    if (state.pending.length && !state.saving) flush();
+  });
+
+  $('addBtn').addEventListener('click', function () {
+    if (!canEdit()) { openSettings(); return; }
+    $('addForm').reset();
+    var ps = people();
+    $('addPerson').value = state.person !== 'All' ? state.person : (ps[0] || '');
+    $('addDlg').showModal();
+    setTimeout(function () { $('addName').focus(); }, 50);
+  });
+
+  $('addForm').addEventListener('submit', function (e) {
+    var submitter = e.submitter;
+    if (submitter && submitter.value === 'cancel') return;
+    var name = $('addName').value.trim();
+    if (!name) { e.preventDefault(); return; }
+    var item = {
+      id: 'u-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8),
+      person: $('addPerson').value || people()[0] || 'Family',
+      item: name,
+      packed: false,
+      category: $('addCat').value.trim() || 'Other',
+      qty: $('addQty').value.trim(),
+      notes: $('addNotes').value.trim()
+    };
+    queueOp({ type: 'add', item: item });
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    if (!canEdit()) return;
+    if (confirm('Mark every item for everyone as unpacked?')) queueOp({ type: 'reset' });
+  });
+
+  function openSettings() {
+    $('tokenInput').value = '';
+    $('tokenState').textContent = state.token ? 'A token is saved on this device, so editing is on.' : 'No token saved on this device. The list is view only.';
+    $('settingsDlg').showModal();
+  }
+  $('settingsBtn').addEventListener('click', openSettings);
+  $('viewOnlySettings').addEventListener('click', openSettings);
+  $('settingsClose').addEventListener('click', function () { $('settingsDlg').close(); });
+
+  $('tokenSave').addEventListener('click', function () {
+    var t = $('tokenInput').value.trim();
+    if (!t) { $('tokenState').textContent = 'Paste a token first.'; return; }
+    var previous = state.token;
+    state.token = t;
+    $('tokenState').textContent = 'Checking token…';
+    fetch(API + '?ref=' + BRANCH + '&t=' + Date.now(), { headers: headers(), cache: 'no-store' }).then(function (res) {
+      if (res.status === 401) throw new Error('GitHub rejected that token. Check you copied all of it.');
+      if (!res.ok) throw new Error('That token cannot read this list (HTTP ' + res.status + ').');
+      lsSet(TOKEN_KEY, t);
+      $('tokenInput').value = '';
+      $('tokenState').textContent = 'Token saved. Editing is on for this device.';
+      state.etag = null;
+      render();
+      refresh(true);
+    }).catch(function (err) {
+      state.token = previous;
+      $('tokenState').textContent = err.message || 'Could not check the token.';
+    });
+  });
+
+  $('tokenClear').addEventListener('click', function () {
+    if (state.pending.length && !confirm('There are unsaved changes. Remove the token anyway?')) return;
+    state.token = '';
+    lsSet(TOKEN_KEY, null);
+    $('tokenState').textContent = 'Token removed. This device is view only.';
+    render();
+  });
+
+  window.addEventListener('beforeunload', function (e) {
+    if (state.pending.length || state.saving) { e.preventDefault(); e.returnValue = ''; }
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') refresh(false);
+    else if (state.pending.length && !state.saving) flush();
+  });
+  window.addEventListener('focus', function () { refresh(false); });
+  window.addEventListener('online', function () { if (state.pending.length) flush(); else refresh(true); });
+  setInterval(function () { refresh(false); }, REFRESH_MS);
+
+  // ---------- start ----------
+  state.token = lsGet(TOKEN_KEY) || '';
+  state.person = lsGet(PERSON_KEY) || 'All';
+  state.filter = lsGet(FILTER_KEY) || 'all';
+  if (['all', 'unpacked', 'packed'].indexOf(state.filter) === -1) state.filter = 'all';
+
+  fetchRemote(false).then(function (remote) {
+    state.sha = remote.sha;
+    state.data = remote.data;
+    state.lastSync = new Date();
+    render();
+    setStatus('Up to date', 'ok');
+  }).catch(function (err) {
+    setStatus(err.message || 'Could not load the list.', 'err');
+    // Fallback: the copy served next to this page (may be a few minutes behind).
+    return fetch(DATA_PATH + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+      state.data = normalize(d);
+      render();
+    }).catch(function () {});
+  });
+})();
+</script>
+</body>
+</html>

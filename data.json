@@ -1,0 +1,1040 @@
+{
+  "version": 1,
+  "people": [
+    "Family",
+    "Michael",
+    "Jennifer",
+    "Jayden",
+    "Sam",
+    "Kristen",
+    "Kids"
+  ],
+  "items": [
+    {
+      "id": "family-001",
+      "person": "Family",
+      "item": "Passports",
+      "packed": false,
+      "category": "Shared Cruise Gear",
+      "qty": "All",
+      "notes": "Keep together in waterproof bag"
+    },
+    {
+      "id": "family-002",
+      "person": "Family",
+      "item": "Cash",
+      "packed": false,
+      "category": "Shared Cruise Gear",
+      "qty": "1 stash",
+      "notes": "Small bills for ports / tips"
+    },
+    {
+      "id": "family-003",
+      "person": "Family",
+      "item": "Ceiling fan",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "Cabin air circulation"
+    },
+    {
+      "id": "family-004",
+      "person": "Family",
+      "item": "Fan magnets",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Set",
+      "notes": "Holds the fan to the metal ceiling"
+    },
+    {
+      "id": "family-005",
+      "person": "Family",
+      "item": "Magnetic hooks",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Set",
+      "notes": "From both lists — cabin hanging"
+    },
+    {
+      "id": "family-006",
+      "person": "Family",
+      "item": "Cruise magnets",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Set",
+      "notes": "Door / cabin metal surfaces"
+    },
+    {
+      "id": "family-007",
+      "person": "Family",
+      "item": "Magnetic whiteboard?",
+      "packed": false,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "Optional — confirm if packing"
+    },
+    {
+      "id": "family-008",
+      "person": "Family",
+      "item": "Curtain clips",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "family-009",
+      "person": "Family",
+      "item": "Towel clips",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Set",
+      "notes": "Pool / balcony towels"
+    },
+    {
+      "id": "family-010",
+      "person": "Family",
+      "item": "Door decorations",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1 set",
+      "notes": "Optional cabin door decor"
+    },
+    {
+      "id": "family-011",
+      "person": "Family",
+      "item": "Folding fan",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "Listed under maybe-needed but previously packed"
+    },
+    {
+      "id": "family-012",
+      "person": "Family",
+      "item": "Waterproof bag",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "From Michael phone list — documents / electronics"
+    },
+    {
+      "id": "family-013",
+      "person": "Family",
+      "item": "Backpack",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "From Michael phone list"
+    },
+    {
+      "id": "family-014",
+      "person": "Family",
+      "item": "Collapsible backpacks / duffle?",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1–2",
+      "notes": "Optional extra carry"
+    },
+    {
+      "id": "family-015",
+      "person": "Family",
+      "item": "Small shoulder bag",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": "Shared day bag if not using personal ones"
+    },
+    {
+      "id": "family-016",
+      "person": "Family",
+      "item": "Ducks",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Pack",
+      "notes": "Cruise duck-hiding tradition"
+    },
+    {
+      "id": "family-017",
+      "person": "Family",
+      "item": "Binoculars",
+      "packed": false,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-018",
+      "person": "Family",
+      "item": "Poo-Pourri",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-019",
+      "person": "Family",
+      "item": "Portable Febreze",
+      "packed": false,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-020",
+      "person": "Family",
+      "item": "Safety pins",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "family-021",
+      "person": "Family",
+      "item": "Ziplock bags",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "Pack",
+      "notes": "Assorted sizes"
+    },
+    {
+      "id": "family-022",
+      "person": "Family",
+      "item": "Laundry bag",
+      "packed": true,
+      "category": "Shared Cruise Gear",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-023",
+      "person": "Family",
+      "item": "Listerine strips / spray",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-024",
+      "person": "Family",
+      "item": "Shampoo",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-025",
+      "person": "Family",
+      "item": "Soap",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-026",
+      "person": "Family",
+      "item": "Conditioner",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-027",
+      "person": "Family",
+      "item": "Wipes and doggie bags",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "family-028",
+      "person": "Family",
+      "item": "Melatonin",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-029",
+      "person": "Family",
+      "item": "Tylenol",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-030",
+      "person": "Family",
+      "item": "Anti-phlegm / mucus",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-031",
+      "person": "Family",
+      "item": "Tums",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-032",
+      "person": "Family",
+      "item": "Migraine relief",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-033",
+      "person": "Family",
+      "item": "Cold / flu — NyQuil & DayQuil",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1 each",
+      "notes": ""
+    },
+    {
+      "id": "family-034",
+      "person": "Family",
+      "item": "Diarrhea relief",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-035",
+      "person": "Family",
+      "item": "Motion sickness patches",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "family-036",
+      "person": "Family",
+      "item": "Famotidine",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": "Acid reducer"
+    },
+    {
+      "id": "family-037",
+      "person": "Family",
+      "item": "Allergy medicine",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-038",
+      "person": "Family",
+      "item": "Gas relief",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-039",
+      "person": "Family",
+      "item": "Caffeine",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-040",
+      "person": "Family",
+      "item": "Petroleum jelly",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "family-041",
+      "person": "Family",
+      "item": "Sunscreen",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "1+",
+      "notes": "Reef-safe if snorkeling"
+    },
+    {
+      "id": "family-042",
+      "person": "Family",
+      "item": "Flossers",
+      "packed": true,
+      "category": "Medicine",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "family-043",
+      "person": "Family",
+      "item": "Sunglasses",
+      "packed": true,
+      "category": "Other",
+      "qty": "",
+      "notes": ""
+    },
+    {
+      "id": "family-044",
+      "person": "Family",
+      "item": "Door stopper for connecting rooms",
+      "packed": false,
+      "category": "Other",
+      "qty": "",
+      "notes": ""
+    },
+    {
+      "id": "michael-001",
+      "person": "Michael",
+      "item": "Toothbrush — Michael",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-002",
+      "person": "Michael",
+      "item": "Toothpaste — Michael",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-003",
+      "person": "Michael",
+      "item": "Hanging toiletry case",
+      "packed": true,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-004",
+      "person": "Michael",
+      "item": "Deodorant — Michael",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-005",
+      "person": "Michael",
+      "item": "Waterproof phone case / pouch",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": "On both lists"
+    },
+    {
+      "id": "michael-006",
+      "person": "Michael",
+      "item": "Water / swim shirts",
+      "packed": true,
+      "category": "Michael",
+      "qty": "2",
+      "notes": "1 with hoodie, 1 without (phone list + typed list)"
+    },
+    {
+      "id": "michael-007",
+      "person": "Michael",
+      "item": "Swim shorts",
+      "packed": true,
+      "category": "Michael",
+      "qty": "2",
+      "notes": "Phone list + typed list"
+    },
+    {
+      "id": "michael-008",
+      "person": "Michael",
+      "item": "Shorts",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Set",
+      "notes": "Everyday"
+    },
+    {
+      "id": "michael-009",
+      "person": "Michael",
+      "item": "Shirts",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Set",
+      "notes": "Everyday"
+    },
+    {
+      "id": "michael-010",
+      "person": "Michael",
+      "item": "Underwear",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "michael-011",
+      "person": "Michael",
+      "item": "Socks",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "michael-012",
+      "person": "Michael",
+      "item": "Crocs",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1 pair",
+      "notes": ""
+    },
+    {
+      "id": "michael-013",
+      "person": "Michael",
+      "item": "Hey Dudes",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1 pair",
+      "notes": "Optional — “lol maybe”"
+    },
+    {
+      "id": "michael-014",
+      "person": "Michael",
+      "item": "Hawaiian shirt",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-015",
+      "person": "Michael",
+      "item": "Nice shorts",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": "Dinner / formal-casual"
+    },
+    {
+      "id": "michael-016",
+      "person": "Michael",
+      "item": "Nice shirt",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": "Dinner / formal-casual"
+    },
+    {
+      "id": "michael-017",
+      "person": "Michael",
+      "item": "Sunglasses",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-018",
+      "person": "Michael",
+      "item": "Pills",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Pack",
+      "notes": "Personal meds (separate from family kit)"
+    },
+    {
+      "id": "michael-019",
+      "person": "Michael",
+      "item": "Prejym",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-020",
+      "person": "Michael",
+      "item": "Mio",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-021",
+      "person": "Michael",
+      "item": "Measuring spoon (1/2 Tbsp)",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-022",
+      "person": "Michael",
+      "item": "ACV",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": "Apple cider vinegar"
+    },
+    {
+      "id": "michael-023",
+      "person": "Michael",
+      "item": "Shaker cup",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-024",
+      "person": "Michael",
+      "item": "Shoulder bag",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-025",
+      "person": "Michael",
+      "item": "Pillows",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1+",
+      "notes": ""
+    },
+    {
+      "id": "michael-026",
+      "person": "Michael",
+      "item": "Charging block",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-027",
+      "person": "Michael",
+      "item": "Charging cords",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "michael-028",
+      "person": "Michael",
+      "item": "Comb?",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": "Confirm if packing"
+    },
+    {
+      "id": "michael-029",
+      "person": "Michael",
+      "item": "Shaver",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-030",
+      "person": "Michael",
+      "item": "Shammy",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-031",
+      "person": "Michael",
+      "item": "Jen’s fun toys",
+      "packed": true,
+      "category": "Michael",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "michael-032",
+      "person": "Michael",
+      "item": "Vibrams",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1 pair",
+      "notes": ""
+    },
+    {
+      "id": "michael-033",
+      "person": "Michael",
+      "item": "Kindle",
+      "packed": true,
+      "category": "Michael",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "michael-034",
+      "person": "Michael",
+      "item": "Royal Carribean hat",
+      "packed": true,
+      "category": "Other",
+      "qty": "",
+      "notes": ""
+    },
+    {
+      "id": "michael-035",
+      "person": "Michael",
+      "item": "Small shoulder bag",
+      "packed": true,
+      "category": "Other",
+      "qty": "",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-001",
+      "person": "Jennifer",
+      "item": "Toothbrush — Jen",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-002",
+      "person": "Jennifer",
+      "item": "Toothpaste — Jen",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-003",
+      "person": "Jennifer",
+      "item": "Deodorant — Jen",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-004",
+      "person": "Jennifer",
+      "item": "Pillow",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-005",
+      "person": "Jennifer",
+      "item": "Contacts / solution",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-006",
+      "person": "Jennifer",
+      "item": "Glasses",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-007",
+      "person": "Jennifer",
+      "item": "Chargers",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-008",
+      "person": "Jennifer",
+      "item": "Bathing suits",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "2",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-009",
+      "person": "Jennifer",
+      "item": "Cover-up",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-010",
+      "person": "Jennifer",
+      "item": "Sports bra",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1+",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-011",
+      "person": "Jennifer",
+      "item": "Bra",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-012",
+      "person": "Jennifer",
+      "item": "Shirts",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "7",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-013",
+      "person": "Jennifer",
+      "item": "Shorts",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "4",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-014",
+      "person": "Jennifer",
+      "item": "Dresses",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-015",
+      "person": "Jennifer",
+      "item": "Underwear",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-016",
+      "person": "Jennifer",
+      "item": "Socks",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Set",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-017",
+      "person": "Jennifer",
+      "item": "Sneakers, flip-flops, Hey Dudes",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "3 pair",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-018",
+      "person": "Jennifer",
+      "item": "Hair stuff",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Kit",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-019",
+      "person": "Jennifer",
+      "item": "Makeup",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "Kit",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-020",
+      "person": "Jennifer",
+      "item": "Jeans",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1+",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-021",
+      "person": "Jennifer",
+      "item": "Shoulder bag",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-022",
+      "person": "Jennifer",
+      "item": "Backup contact solution",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jennifer-023",
+      "person": "Jennifer",
+      "item": "Kindle",
+      "packed": false,
+      "category": "Jennifer",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jayden-001",
+      "person": "Jayden",
+      "item": "Toothbrush — Jayden",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jayden-002",
+      "person": "Jayden",
+      "item": "Deodorant — Jayden",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "jayden-003",
+      "person": "Jayden",
+      "item": "Clothes / extras (add as needed)",
+      "packed": false,
+      "category": "Jayden",
+      "qty": "—",
+      "notes": "No clothing list was provided yet"
+    },
+    {
+      "id": "jayden-004",
+      "person": "Jayden",
+      "item": "Cruise waiver for Jayden",
+      "packed": false,
+      "category": "Documents / Maybe Needed",
+      "qty": "1",
+      "notes": "May not be needed"
+    },
+    {
+      "id": "jayden-005",
+      "person": "Jayden",
+      "item": "Marriage certificate for Jayden",
+      "packed": false,
+      "category": "Documents / Maybe Needed",
+      "qty": "1",
+      "notes": "May not be needed"
+    },
+    {
+      "id": "sam-001",
+      "person": "Sam",
+      "item": "Toothbrush — Sam",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "sam-002",
+      "person": "Sam",
+      "item": "Diapers",
+      "packed": false,
+      "category": "Sam",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "sam-003",
+      "person": "Sam",
+      "item": "Soap in soap bag",
+      "packed": false,
+      "category": "Sam",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "kristen-001",
+      "person": "Kristen",
+      "item": "Toothbrush — Kristen",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    },
+    {
+      "id": "kristen-002",
+      "person": "Kristen",
+      "item": "Diapers",
+      "packed": false,
+      "category": "Kristen",
+      "qty": "Pack",
+      "notes": ""
+    },
+    {
+      "id": "kristen-003",
+      "person": "Kristen",
+      "item": "Doctor note — if pregnant",
+      "packed": false,
+      "category": "Documents / Maybe Needed",
+      "qty": "1",
+      "notes": "May not be needed"
+    },
+    {
+      "id": "kids-001",
+      "person": "Kids",
+      "item": "Toothpaste — Kids",
+      "packed": false,
+      "category": "Toiletries",
+      "qty": "1",
+      "notes": ""
+    }
+  ]
+}
